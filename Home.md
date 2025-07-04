@@ -41,4 +41,4 @@ Open `index.html` in your browser. Use the navigation bar to explore About, Prod
 - Fonts and icons by Google Fonts & Font Awesome
 
 ## 🧾 License
-License to be finalized.
+This project is licensed under the MIT License.
