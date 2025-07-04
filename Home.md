@@ -18,6 +18,6 @@ TechNest is a modern and responsive tech-themed website showcasing services, pro
 To install the project locally:
 
 ```bash
-git clone https://github.com/brijpatel88/technest.git
+git clone https://github.com/brijpatel88/July4_Assignment_3.git
 cd technest
 open index.html
