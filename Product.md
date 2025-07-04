@@ -25,7 +25,7 @@ open product.html
 ```
 
 ### 📽️ Install Demo
-![Installation GIF](https://yourdomain.com/install-demo.gif)
+<img src="assets/image/image.png" width="48%" />
 
 ## 🚀 Usage
 Open `product.html` to browse sample products with names, pricing, and hover animations. Designed to be replaced with real offerings in the future.
