@@ -25,7 +25,7 @@ open index.html
 ```
 
 ### 📽️ Install Demo
-![Installation GIF](https://yourdomain.com/install-demo.gif)
+<img src="assets/image/image.png" width="48%" />
 
 ## 🚀 Usage
 Open `index.html` in your browser. Use the navigation bar to explore About, Product, and Contact pages. Scroll through the hero section and homepage highlights.
