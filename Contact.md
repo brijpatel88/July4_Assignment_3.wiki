@@ -25,7 +25,7 @@ open contact.html
 ```
 
 ### 📽️ Install Demo
-![Installation GIF](https://yourdomain.com/install-demo.gif)
+<img src="assets/image/image.png" width="48%" />
 
 ## 🚀 Usage
 Open `contact.html` and fill in the form. Ideal for integration with services like EmailJS or Netlify Forms for real-time submissions.
