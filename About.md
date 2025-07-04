@@ -25,7 +25,7 @@ open about.html
 ```
 
 ### 📽️ Install Demo
-![Installation GIF](https://yourdomain.com/install-demo.gif)
+<img src="assets/image/image.png" width="48%" />
 
 ## 🚀 Usage
 Open `about.html` to view project details, creator introduction, and site background. This is a static page styled with CSS.
