@@ -1,0 +1,1 @@
+&copy; 2025 Tech Nest, all rights reserved. 
